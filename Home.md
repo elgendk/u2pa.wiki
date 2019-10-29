@@ -1,5 +1,3 @@
-__TOC__
-
 # Introduction #
 The TopWin6 software that comes with the Top2005+ Universal Programmer does not use the hardware to the full extent.
 
