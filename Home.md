@@ -25,4 +25,4 @@ However it is extremely easy to add support for new EPROMs and SRAMs.
 See [blog-post](http://elgensrepairs.blogspot.dk/2012/05/extending-usage-of-top2005-universal.html)
 
 # Latest Release Notes #
-Find them [here](https://bitbucket.org/Elgen/u2pa/src/462cf94acd5de491375842cabf2a6271e150c60c/Lib/Doc/ReleaseNotes.txt)
+Find them [here](https://github.com/elgendk/u2pa/blob/9546ce03d7d9d6033fdb89f8a829c065fdaa97c5/Lib/Doc/ReleaseNotes.txt)
